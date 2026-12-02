@@ -1,10 +1,12 @@
-# LabArchivesAgent
+# LabArchives
+
+A Biorouter extension for LabArchives.
 
 Retired. This extension no longer calls LabArchives and only reports that it is retired. Remove it.
 
 Current version: **0.2.0**
 
-> **Retired.** LabArchivesAgent was retired on 2026-11-22 and no longer calls any service. Why: LabArchives signs every API call with an access key id, an expiry and an HMAC signature on a regional host. This extension sent a plain key instead, so it never worked, and no LabArchives account was available to test a rebuild. Use instead: Open your notebooks in LabArchives in the browser. If your lab needs LabArchives in Biorouter, ask for it in BAAM.
+> **Retired.** LabArchives was retired on 2026-11-22 and no longer calls any service. Why: LabArchives signs every API call with an access key id, an expiry and an HMAC signature on a regional host. This extension sent a plain key instead, so it never worked, and no LabArchives account was available to test a rebuild. Use instead: Open your notebooks in LabArchives in the browser. If your lab needs LabArchives in Biorouter, ask for it in BAAM.
 
 This is the final release of a retired Biorouter extension. It replaces every
 earlier tool with one, `labarchives_status`, which shows the notice above. It holds no
@@ -13,7 +15,7 @@ Biorouter once you no longer need the notice.
 
 ## Tools
 
-- `labarchives_status`: shows why LabArchivesAgent was retired and what to use instead. It calls no service.
+- `labarchives_status`: shows why LabArchives was retired and what to use instead. It calls no service.
 
 ## Bundled skills
 
